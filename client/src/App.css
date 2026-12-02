@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f4f6fb; margin: 0; color: #1f2d4d; }
+.container { max-width: 1000px; margin: 30px auto; padding: 0 16px; }
+h1 { text-align: center; }
+
+.cards { display: flex; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+.card {
+  flex: 1; min-width: 150px; background: #fff; padding: 16px; border-radius: 10px;
+  text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card p { font-size: 26px; font-weight: bold; color: #3b6cf6; margin: 6px 0; }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.tab {
+  background: #e5e9f2; color: #1f2d4d; border: none; padding: 10px 18px;
+  border-radius: 6px; cursor: pointer;
+}
+.tab.active { background: #3b6cf6; color: #fff; }
+
+.box {
+  background: #fff; padding: 20px; border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08); margin-bottom: 20px;
+}
+.toolbar { display: flex; justify-content: space-between; align-items: center; }
+select, input {
+  padding: 8px; border: 1px solid #cfd6e4; border-radius: 6px; font-size: 14px;
+}
+button {
+  background: #3b6cf6; color: #fff; border: none; padding: 10px 18px;
+  border-radius: 6px; cursor: pointer;
+}
+button:disabled { background: #9db5f5; cursor: not-allowed; }
+button.danger { background: #d93025; padding: 6px 12px; }
+
+.form { display: flex; flex-direction: column; gap: 12px; max-width: 420px; }
+.form.inline { flex-direction: row; max-width: none; }
+.form.inline input { flex: 1; }
+.form label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+
+.success { color: #1e8e3e; font-weight: bold; }
+.error { color: #d93025; font-weight: bold; }
+
+.room-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px; margin-top: 16px;
+}
+.room-card {
+  border: 1px solid #e5e9f2; border-radius: 10px; padding: 14px; background: #fafbfe;
+}
+.room-card.full { opacity: 0.7; }
+.room-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+.room-card p { margin: 6px 0; font-size: 14px; text-transform: capitalize; }
+
+.badge {
+  font-size: 12px; padding: 3px 8px; border-radius: 12px; color: #fff; text-transform: capitalize;
+}
+.badge-green { background: #1e8e3e; }
+.badge-red { background: #d93025; }
+.badge-gray { background: #6b7280; }
+
+.bar-track { background: #e5e9f2; height: 12px; border-radius: 4px; margin: 8px 0 4px; }
+.bar-fill { background: #3b6cf6; height: 100%; border-radius: 4px; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 10px; border-bottom: 1px solid #e5e9f2; text-align: left; }

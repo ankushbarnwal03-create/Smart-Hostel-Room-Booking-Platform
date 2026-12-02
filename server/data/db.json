@@ -1,0 +1,62 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "number": "101",
+      "floor": 1,
+      "type": "single",
+      "beds": 1,
+      "fee": 6000
+    },
+    {
+      "id": 2,
+      "number": "102",
+      "floor": 1,
+      "type": "double",
+      "beds": 2,
+      "fee": 4500
+    },
+    {
+      "id": 3,
+      "number": "103",
+      "floor": 1,
+      "type": "triple",
+      "beds": 3,
+      "fee": 3500
+    },
+    {
+      "id": 4,
+      "number": "201",
+      "floor": 2,
+      "type": "double",
+      "beds": 2,
+      "fee": 4500
+    },
+    {
+      "id": 5,
+      "number": "202",
+      "floor": 2,
+      "type": "triple",
+      "beds": 3,
+      "fee": 3500
+    },
+    {
+      "id": 6,
+      "number": "203",
+      "floor": 2,
+      "type": "single",
+      "beds": 1,
+      "fee": 6000
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1796186892915,
+      "name": "ankush",
+      "rollNo": "1234",
+      "roomId": 2,
+      "status": "active",
+      "createdAt": "2026-12-02T04:48:12.915Z"
+    }
+  ]
+}
